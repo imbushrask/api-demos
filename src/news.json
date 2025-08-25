@@ -1,0 +1,22 @@
+{
+"articles": [
+{
+"title": "India wins gold at Olympics",
+"url": "https://example.com/india-gold",
+"description": "India's star athlete wins gold in the final race.",
+"content": "In an incredible performance..."
+},
+{
+"title": "New tech hub opens in Bangalore",
+"url": "https://example.com/bangalore-tech",
+"description": "Bangalore strengthens its position as India's Silicon Valley.",
+"content": "The new facility will host..."
+},
+{
+"title": "Monsoon brings heavy rains",
+"url": "https://example.com/monsoon-rains",
+"description": "Several states are on high alert as monsoon rains intensify.",
+"content": "The Meteorological Department has issued..."
+}
+]
+}
